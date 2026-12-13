@@ -521,13 +521,7 @@
     "precio": 24999,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6",
-      "8",
-      "10",
-      "12",
-      "16"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA2255620744",
@@ -553,7 +547,8 @@
         "id": "MLA2255387376",
         "talle": "14"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_cortos_manga_corta_estampa_brilla_en_la_oscuridad_blanco_boca_1791232781589_0.webp",
@@ -742,7 +737,8 @@
     "talles": [
       "6",
       "10",
-      "14"
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -995,7 +991,10 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "varon",
     "talles": [
-      "8"
+      "10",
+      "12",
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -1035,7 +1034,12 @@
     "precio": 28999,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "varon",
-    "talles": [],
+    "talles": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
     "ml": [
       {
         "id": "MLA1608772277",
@@ -1061,8 +1065,7 @@
         "id": "MLA1608797967",
         "talle": "16"
       }
-    ],
-    "agotado": true
+    ]
   },
   {
     "imagen": "pijamas_cortos_manga_corta_estampa_brilla_en_la_oscuridad_gris_roblox_2_1791232893952_0.webp",
@@ -1199,7 +1202,10 @@
     "precio": 28999,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [],
+    "talles": [
+      "12",
+      "14"
+    ],
     "ml": [
       {
         "id": "MLA1577542755",
@@ -1225,8 +1231,7 @@
         "id": "MLA1577581167",
         "talle": "14"
       }
-    ],
-    "agotado": true
+    ]
   },
   {
     "imagen": "pijamas_cortos_manga_corta_estampa_brilla_en_la_oscuridad_kuromi_1791232932150_0.jpg",
@@ -1240,8 +1245,11 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
+      "6",
+      "8",
       "12",
-      "14"
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -1287,6 +1295,7 @@
     "talles": [
       "6",
       "8",
+      "10",
       "12"
     ],
     "ml": [
@@ -1461,11 +1470,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6",
-      "8",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1783141853",
@@ -1491,7 +1496,8 @@
         "id": "MLA1783117083",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_estampa_brilla_en_la_oscuridad_blanco_kitty2_1791232997749_0.webp",
@@ -1505,12 +1511,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6",
-      "8",
-      "10",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA3185144344",
@@ -1536,7 +1537,8 @@
         "id": "MLA3185323096",
         "talle": "16"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_estampa_brilla_en_la_oscuridad_blanco_my_melody_1791233006258_0.webp",
@@ -1551,11 +1553,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "10",
-      "12",
-      "16"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA3185321514",
@@ -1581,7 +1579,8 @@
         "id": "MLA3185205666",
         "talle": "14"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_estampa_brilla_en_la_oscuridad_blanco_snoopy_1791233016557_0.webp",
@@ -1596,11 +1595,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6",
-      "8",
-      "10"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1783117081",
@@ -1626,7 +1621,8 @@
         "id": "MLA1783179323",
         "talle": "12"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_estampa_brilla_en_la_oscuridad_gris_afa_argentina_1791233026707_0.jpg",
@@ -2017,10 +2013,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "8",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1506330797",
@@ -2046,7 +2039,8 @@
         "id": "MLA1506343841",
         "talle": "16"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_soft_estampa_brilla_en_la_oscuridad_blanco_la_bubu_1791233125279_0.jpg",
@@ -2104,7 +2098,6 @@
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "varon",
     "talles": [
-      "6",
       "10"
     ],
     "ml": [
@@ -2191,9 +2184,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1506267395",
@@ -2207,7 +2198,8 @@
         "id": "MLA1506345221",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "pijamas_largos_soft_estampa_brilla_en_la_oscuridad_gris_minecraft_1791233166279_0.jpg",
@@ -2698,7 +2690,8 @@
     "talles": [
       "6",
       "8",
-      "10"
+      "10",
+      "16"
     ],
     "ml": [
       {
@@ -2739,11 +2732,7 @@
     "precio": 28999,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "varon",
-    "talles": [
-      "4",
-      "6",
-      "8"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA4032602820",
@@ -2757,7 +2746,8 @@
         "id": "MLA2155481517",
         "talle": "6"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_898002-MLA119717812127_102026-O.webp",
@@ -2798,9 +2788,7 @@
     "precio": 28999,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "varon",
-    "talles": [
-      "8"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA2371236112",
@@ -2810,7 +2798,8 @@
         "id": "MLA2371222876",
         "talle": "8"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_842189-MLA121616159933_112026-O.webp",
