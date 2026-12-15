@@ -523,11 +523,7 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "6",
-      "8",
-      "10",
-      "12",
-      "16"
+      "6"
     ],
     "ml": [
       {
@@ -1470,9 +1466,7 @@
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "6",
-      "8",
-      "12"
+      "6"
     ],
     "ml": [
       {
@@ -1606,11 +1600,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6",
-      "8",
-      "10"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1783117081",
@@ -1636,7 +1626,8 @@
         "id": "MLA1783179323",
         "talle": "12"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_716928-MLA83564036775_042025-O.jpg",
@@ -2035,7 +2026,6 @@
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "8",
       "12"
     ],
     "ml": [
@@ -2211,9 +2201,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1506267395",
@@ -2227,7 +2215,8 @@
         "id": "MLA1506345221",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_758799-MLA112782795354_062026-O.jpg",
@@ -2929,10 +2918,7 @@
     "precio": 30000,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "8",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA2255387380",
@@ -2942,6 +2928,7 @@
         "id": "MLA1515277233",
         "talle": "12"
       }
-    ]
+    ],
+    "agotado": true
   }
 ]
