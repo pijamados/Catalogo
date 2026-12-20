@@ -1864,9 +1864,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "10"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA2145998170",
@@ -1892,7 +1890,8 @@
         "id": "MLA2146011040",
         "talle": "8"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_726689-MLA111868457009_052026-O.webp",
