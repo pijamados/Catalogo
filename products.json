@@ -1850,9 +1850,9 @@
     ]
   },
   {
-    "imagen": "https://http2.mlstatic.com/D_865351-MLA115784629170_092026-O.jpg",
+    "imagen": "https://http2.mlstatic.com/D_630910-MLA117240339093_092026-O.jpg",
     "galeria": [
-      "https://http2.mlstatic.com/D_630910-MLA117240339093_092026-O.jpg",
+      "https://http2.mlstatic.com/D_865351-MLA115784629170_092026-O.jpg",
       "https://http2.mlstatic.com/D_754324-MLA116997754637_082026-O.webp",
       "https://http2.mlstatic.com/D_778367-MLA117240251147_092026-O.webp",
       "https://http2.mlstatic.com/D_893477-MLA86917558213_062025-O.webp"
@@ -1862,7 +1862,9 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [],
+    "talles": [
+      "10"
+    ],
     "ml": [
       {
         "id": "MLA2145998170",
@@ -1888,8 +1890,7 @@
         "id": "MLA2146011040",
         "talle": "8"
       }
-    ],
-    "agotado": true
+    ]
   },
   {
     "imagen": "https://http2.mlstatic.com/D_726689-MLA111868457009_052026-O.webp",
