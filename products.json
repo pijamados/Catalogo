@@ -523,10 +523,7 @@
     "categoria": "mujer",
     "talles": [
       "6",
-      "8",
-      "10",
-      "12",
-      "16"
+      "8"
     ],
     "ml": [
       {
@@ -1459,8 +1456,7 @@
     "categoria": "mujer",
     "talles": [
       "6",
-      "8",
-      "12"
+      "8"
     ],
     "ml": [
       {
@@ -1595,8 +1591,6 @@
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "6",
-      "8",
       "10"
     ],
     "ml": [
@@ -1974,10 +1968,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "8",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1498461185",
@@ -2003,7 +1994,8 @@
         "id": "MLA1498383321",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_885408-MLA121960917843_112026-O.webp",
@@ -2021,10 +2013,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "8",
-      "12"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1506330797",
@@ -2050,7 +2039,8 @@
         "id": "MLA1506343841",
         "talle": "16"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_903379-MLA85840419298_062025-O.jpg",
@@ -2198,9 +2188,7 @@
     "precio": 32000,
     "descripcion": "Brilla en la oscuridad · Manga larga · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "6"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA1506267395",
@@ -2214,7 +2202,8 @@
         "id": "MLA1506345221",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_758799-MLA112782795354_062026-O.jpg",
@@ -2918,8 +2907,7 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "8",
-      "12"
+      "8"
     ],
     "ml": [
       {
