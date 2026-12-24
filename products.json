@@ -738,7 +738,11 @@
     "categoria": "varon",
     "talles": [
       "6",
-      "14"
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -1195,7 +1199,8 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "14"
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -1236,7 +1241,10 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
     "talles": [
-      "14"
+      "6",
+      "8",
+      "14",
+      "16"
     ],
     "ml": [
       {
@@ -2917,6 +2925,7 @@
     "categoria": "mujer",
     "talles": [
       "8",
+      "10",
       "12"
     ],
     "ml": [
@@ -2927,6 +2936,10 @@
       {
         "id": "MLA1515277233",
         "talle": "12"
+      },
+      {
+        "id": "MLA1515342187",
+        "talle": "10"
       }
     ]
   }
