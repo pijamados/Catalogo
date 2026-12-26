@@ -2978,5 +2978,51 @@
         "talle": "6"
       }
     ]
+  },
+  {
+    "imagen": "https://http2.mlstatic.com/D_868403-MLA122685875468_122026-O.jpg",
+    "galeria": [
+      "https://http2.mlstatic.com/D_648467-MLA124569094723_122026-O.webp",
+      "https://http2.mlstatic.com/D_749085-MLA102079020855_122025-O.jpg"
+    ],
+    "rubro": "pijamas",
+    "nombre": "Pijama Infantil Niñas Snoopy Verano Morley Kitty",
+    "precio": 23999,
+    "descripcion": "Pijama infantil colección Primavera / Verano. Musculosa de bretel y short de morley sublimado Súper frescos para las noches mas calurosas!!",
+    "categoria": "mujer",
+    "talles": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "ml": [
+      {
+        "id": "MLA4385063072",
+        "talle": "16"
+      },
+      {
+        "id": "MLA2441085003",
+        "talle": "12"
+      },
+      {
+        "id": "MLA2441046623",
+        "talle": "6"
+      },
+      {
+        "id": "MLA2441046621",
+        "talle": "8"
+      },
+      {
+        "id": "MLA2440982439",
+        "talle": "10"
+      },
+      {
+        "id": "MLA2440982437",
+        "talle": "14"
+      }
+    ]
   }
 ]
