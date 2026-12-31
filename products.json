@@ -2733,8 +2733,7 @@
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "varon",
     "talles": [
-      "4",
-      "8"
+      "4"
     ],
     "ml": [
       {
@@ -2902,9 +2901,7 @@
     "precio": 30000,
     "descripcion": "Brilla en la oscuridad · Manga corta · Algodón peinado premium",
     "categoria": "mujer",
-    "talles": [
-      "8"
-    ],
+    "talles": [],
     "ml": [
       {
         "id": "MLA2255387380",
@@ -2918,7 +2915,8 @@
         "id": "MLA1515342187",
         "talle": "10"
       }
-    ]
+    ],
+    "agotado": true
   },
   {
     "imagen": "https://http2.mlstatic.com/D_863037-MLA122685245140_122026-O.webp",
